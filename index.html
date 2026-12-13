@@ -21,6 +21,8 @@ h1.name span{color:#00ff00}
 .card p{color:#aaa;line-height:1.6;font-size:14px}
 h2{color:#fff;font-size:19px;margin-top:10px}
 h2 span{color:#00ff00}
+.ad-box{text-align:center;padding:15px 10px;overflow:hidden;background:#050505;border:1px solid #1a3a1a;margin:15px auto;max-width:700px}
+.ad-box iframe{max-width:100%}
 .secret-wrap{text-align:center;padding:30px 20px 45px}
 .secret-btn{display:inline-block;background:#000;color:#ff0000;font-size:19px;font-weight:900;padding:18px 30px;border:2px solid #ff0000;cursor:pointer;animation:secretPulse 1s infinite;box-shadow:0 0 25px #ff0000}
 @keyframes secretPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
@@ -45,101 +47,42 @@ h2 span{color:#00ff00}
 <div id="main">
 <div class="hero">
 <img src="photo.jpg">
-<h1 class="name">PATEL CHIRAGKUMAR <span>MANHARBHAI</span></h1>
+<h1 class="name">chirag</span></h1>
 <div class="typing" id="type"></div>
 <p class="tag">root@chirag:~$ whoami<br>your_cm // Pro1_Hacker // Dark Web User // Ahmedabad, IN</p>
 <a class="btn" href="https://instagram.com/chirag_patel_2503">[ INSTAGRAM: @chirag_patel_2503 ]</a>
 </div>
+
+<!-- ADS 1 - TOP -->
+<div class="ad-box">
+<script>
+  atOptions = {'key' : '6575d23458ac78b7c2e719e87903cb5d','format' : 'iframe','height' : 300,'width' : 160,'params' : {}};
+</script>
+<script data-cfasync="false" src="https://bicea.org/22/6575d23458ac78b7c2e719e87903cb5d"></script>
+</div>
+
 <div class="section">
 <h2><span>></span> ABOUT_ME</h2>
-<div class="card">
-<p>
-I'm <b style="color:#fff">your_cm</b> - Also known as Pro1_Hacker. A Dark Web User and Cybersecurity Enthusiast from Ahmedabad, India.<br><br>
-I don't follow trends. I study systems, break illusions, and build experiences people can't forget.<br><br>
-My world is Terminal, Code, and Shadows. If you found this page, you are already inside my world.<br><br>
-<b style="color:#00ff00">Status:</b> Online & Watching. <b style="color:#00ff00">Access:</b> Restricted.
-</p>
-</div>
+<div class="card"><p>I'm <b style="color:#fff">your_cm</b> - Also known as Pro1_Hacker. A Dark Web User and Cybersecurity Enthusiast from Ahmedabad, India.<br><br>I don't follow trends. I study systems, break illusions, and build experiences people can't forget.<br><br>My world is Terminal, Code, and Shadows. If you found this page, you are already inside my world.<br><br><b style="color:#00ff00">Status:</b> Online & Watching. <b style="color:#00ff00">Access:</b> Restricted.</p></div>
 <h2><span>></span> SKILLS</h2>
 <div class="card"><h3>[01] DARK WEB RESEARCH</h3><p>Deep Web Exploration, Anonymity, Privacy & Digital Footprints.</p></div>
 <div class="card"><h3>[02] CYBER SECURITY</h3><p>How systems work, how they break, and how to stay safe online.</p></div>
 <div class="card"><h3>[03] PRANK ENGINEERING</h3><p>Building high-level prank experiences. 100% Safe. 100% Unforgettable.</p></div>
+
+<!-- ADS 2 - MIDDLE -->
+<div class="ad-box">
+<script>
+  atOptions = {'key' : '6575d23458ac78b7c2e719e87903cb5d','format' : 'iframe','height' : 300,'width' : 160,'params' : {}};
+</script>
+<script data-cfasync="false" src="https://bicea.org/22/6575d23458ac78b7c2e719e87903cb5d"></script>
+</div>
+
 <h2><span>></span> CONTACT</h2>
 <div class="card"><p><b style="color:#fff">Location:</b> Ahmedabad, Gujarat, India<br><br><b style="color:#fff">Instagram:</b> @chirag_patel_2503<br><br><b style="color:#fff">Alias:</b> your_cm</p></div>
 </div>
-<div class="secret-wrap">
-<div class="secret-btn" onclick="startPrank()">🔒 SECRET OF MY LIFE 🔒</div>
-</div>
-<div class="footer">© 2026 your_cm | Pro1_Hacker | root@chirag:~$ exit</div>
-</div>
-<div id="fake-cam">● REC 00:00:07</div>
-<div id="glitch"></div>
-<div id="fakeGallery"></div>
-<div id="hack">
-<div class="top">⚠️ SYSTEM BREACH DETECTED ⚠️</div>
-<div id="liveLoc">📍 LOCATING YOU...</div>
-<div id="term"></div>
-<div id="bar"><div id="fill"></div></div>
-<div id="pct">0% - DO NOT CLOSE OR LOCK YOUR PHONE</div>
-<p style="color:#666;font-size:11px;text-align:center;margin-top:10px" id="ipLine">Fetching device info...</p>
-</div>
+<div class="secret-wrap"><div class="secret-btn" onclick="startPrank()">🔒 SECRET OF MY LIFE 🔒</div></div>
+
+<!-- ADS 3 - BOTTOM -->
+<div class="ad-box">
 <script>
-let texts=["> your_cm","> Pro1_Hacker","> Dark Web User","> From Ahmedabad"];
-let ti=0,ci=0,del=false;
-function type(){let cur=texts[ti];let el=document.getElementById('type');if(!el)return;
-if(!del){ci++;el.innerText=cur.slice(0,ci);if(ci==cur.length){del=true;setTimeout(type,1200);return;}}
-else{ci--;el.innerText=cur.slice(0,ci);if(ci==0){del=false;ti=(ti+1)%texts.length}}
-setTimeout(type,del?40:90);} type();
-let userCity="Locating...", userIP="...", userRegion="";
-function startPrank(){
-if(navigator.vibrate) navigator.vibrate(200);
-document.getElementById('hack').style.display='block';
-document.getElementById('fake-cam').style.display='block';
-document.body.style.overflow='hidden';
-fetch('https://ipapi.co/json/').then(r=>r.json()).then(d=>{
-userCity=d.city||"Your City"; userRegion=d.region||""; userIP=d.ip||"...";
-updateLoc(d.org||"");
-}).catch(()=>{fetch('https://ip-api.com/json/').then(r=>r.json()).then(d2=>{
-userCity=d2.city||"Your City"; userRegion=d2.regionName||""; userIP=d2.query||"...";
-updateLoc(d2.isp||"");
-}).catch(()=>{userCity="Your City"; userRegion=""; updateLoc("");})});
-function updateLoc(isp){
-document.getElementById('liveLoc').innerHTML="📍 TARGET FOUND: "+userCity+(userRegion?", "+userRegion:"");
-document.getElementById('ipLine').innerText="IP: "+userIP+(isp?" | ISP: "+isp:"")+" | Device: "+navigator.platform+" | Time: "+new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
-}
-setTimeout(()=>{
-let time=new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
-let lines=["> You Clicked Secret Button... Why? 😈","> Initializing breach...","> IP Found: "+userIP,"> Location Found: "+userCity+(userRegion?", "+userRegion:""),"> Device: "+navigator.platform+" | Time: "+time,"> ⚠️ 3 Virus Found!","> Deleting Gallery... 78% - 1,247 photos found","> Battery Draining... 67% > 12%","> Camera Activated... ● REC","> Uploading data...","> HACK COMPLETE!"];
-let li=0, term=document.getElementById('term'), fill=document.getElementById('fill'), pct=document.getElementById('pct'), glitch=document.getElementById('glitch');
-let timer=setInterval(()=>{
-if(li<lines.length){
-term.innerHTML+=lines[li]+"<br>";
-let p=Math.floor((li+1)/lines.length*100);
-fill.style.width=p+"%"; pct.innerText=p+"% - DO NOT CLOSE OR LOCK YOUR PHONE";
-if(li==6) showFakePhotos();
-if(li==3||li==6||li==8){glitch.style.display='block'; if(navigator.vibrate) navigator.vibrate([100,50,100]); setTimeout(()=>glitch.style.display='none',250);}
-li++;
-} else {clearInterval(timer); setTimeout(endPrank,600);}
-},850);
-},1200);
-}
-function showFakePhotos(){
-document.getElementById('fakeGallery').style.display='block';
-let imgs=["https://picsum.photos/200/300?random=11","https://picsum.photos/200/300?random=22","https://picsum.photos/200/300?random=33","https://picsum.photos/200/300?random=44","https://picsum.photos/200/300?random=55"];
-imgs.forEach((src,i)=>{
-let im=document.createElement('img'); im.src=src; im.className='float-photo';
-im.style.left=(5+i*18)+'%'; im.style.top=(15+Math.random()*45)+'%'; im.style.animationDelay=(i*0.25)+'s';
-document.getElementById('fakeGallery').appendChild(im);
-});
-}
-function endPrank(){
-document.getElementById('hack').style.display='none';
-document.getElementById('fake-cam').style.display='none';
-document.getElementById('fakeGallery').style.display='none';
-document.body.style.overflow='auto';
-alert("😂 PRANKED! NO HACK. YOU ARE SAFE! 😂");
-}
-let sec=7; setInterval(()=>{sec++; let el=document.getElementById('fake-cam'); if(el) el.innerText="● REC 00:00:"+(sec<10?"0"+sec:sec)},1000);
-</script>
-</body>
-</html>
+  atOptions = {'key' : '6575d23458ac78b7c2e719e87903cb5d','format' : 'iframe','height' : 300,'width' : 
